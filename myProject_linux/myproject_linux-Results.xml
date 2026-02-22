@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites errors="0" failures="0" tests="0" name="myproject_linux-Results.xml"> 
+  <testsuite errors="0" failures="0" tests="12" name="osapi"> 
+        <testcase classname="CUnit.osapi" name="TEST_ThreadName" time="0"/>
+        <testcase classname="CUnit.osapi" name="TEST_ThreadCreation" time="0"/>
+        <testcase classname="CUnit.osapi" name="TEST_ThreadJoin" time="0"/>
+        <testcase classname="CUnit.osapi" name="TEST_ThreadSleep" time="0"/>
+        <testcase classname="CUnit.osapi" name="TEST_ThreadPriority" time="0"/>

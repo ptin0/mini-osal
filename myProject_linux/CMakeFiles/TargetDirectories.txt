@@ -1,0 +1,15 @@
+/home/pitau/data-local/code/osfes/myProject_linux/CMakeFiles/myproject_linux.dir
+/home/pitau/data-local/code/osfes/myProject_linux/CMakeFiles/package.dir
+/home/pitau/data-local/code/osfes/myProject_linux/CMakeFiles/package_source.dir
+/home/pitau/data-local/code/osfes/myProject_linux/CMakeFiles/edit_cache.dir
+/home/pitau/data-local/code/osfes/myProject_linux/CMakeFiles/rebuild_cache.dir
+/home/pitau/data-local/code/osfes/myProject_linux/cunit/CMakeFiles/cunit.dir
+/home/pitau/data-local/code/osfes/myProject_linux/cunit/CMakeFiles/package.dir
+/home/pitau/data-local/code/osfes/myProject_linux/cunit/CMakeFiles/package_source.dir
+/home/pitau/data-local/code/osfes/myProject_linux/cunit/CMakeFiles/edit_cache.dir
+/home/pitau/data-local/code/osfes/myProject_linux/cunit/CMakeFiles/rebuild_cache.dir
+/home/pitau/data-local/code/osfes/myProject_linux/osapi/CMakeFiles/osapi.dir
+/home/pitau/data-local/code/osfes/myProject_linux/osapi/CMakeFiles/package.dir
+/home/pitau/data-local/code/osfes/myProject_linux/osapi/CMakeFiles/package_source.dir
+/home/pitau/data-local/code/osfes/myProject_linux/osapi/CMakeFiles/edit_cache.dir
+/home/pitau/data-local/code/osfes/myProject_linux/osapi/CMakeFiles/rebuild_cache.dir

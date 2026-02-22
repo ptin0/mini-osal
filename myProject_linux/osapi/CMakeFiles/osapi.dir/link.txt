@@ -1,0 +1,2 @@
+/usr/bin/ar qc libosapi.a CMakeFiles/osapi.dir/linux/osapi_linux.cpp.o
+/usr/bin/ranlib libosapi.a

@@ -1,0 +1,164 @@
+[
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/main.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/main.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/main.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/main.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_00_thread_name.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_00_thread_name.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_00_thread_name.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_00_thread_name.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_01_thread_creation.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_01_thread_creation.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_01_thread_creation.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_01_thread_creation.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_02_thread_join.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_02_thread_join.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_02_thread_join.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_02_thread_join.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_03_thread_suspend_resume.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_03_thread_suspend_resume.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_03_thread_suspend_resume.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_03_thread_suspend_resume.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_04_thread_delay.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_04_thread_delay.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_04_thread_delay.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_04_thread_delay.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_05_thread_priority.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_05_thread_priority.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_05_thread_priority.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_05_thread_priority.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_06_thread_priority_change.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_06_thread_priority_change.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_06_thread_priority_change.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_06_thread_priority_change.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_07_thread_run_detailed.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_07_thread_run_detailed.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_07_thread_run_detailed.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_07_thread_run_detailed.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_08_thread_state.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_08_thread_state.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_08_thread_state.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_08_thread_state.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_09_thread_suspend_inactive.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_09_thread_suspend_inactive.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_09_thread_suspend_inactive.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_09_thread_suspend_inactive.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_10_thread_stack_size.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_10_thread_stack_size.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_10_thread_stack_size.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_10_thread_stack_size.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_20_mutex.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_20_mutex.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_20_mutex.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_20_mutex.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_21_recursive_mutex.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_21_recursive_mutex.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_21_recursive_mutex.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_21_recursive_mutex.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_22_mutex_detailed.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_22_mutex_detailed.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_22_mutex_detailed.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_22_mutex_detailed.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi_test -std=gnu++20 -o CMakeFiles/myproject_linux.dir/osapi_test/test_30_mortal_thread.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_30_mortal_thread.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi_test/test_30_mortal_thread.cpp",
+  "output": "CMakeFiles/myproject_linux.dir/osapi_test/test_30_mortal_thread.cpp.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux/cunit",
+  "command": "/usr/lib64/ccache/cc  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit  -Wall -Werror -Werror=strict-prototypes -o CMakeFiles/cunit.dir/Sources/Basic/Basic.c.o -c /home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Basic/Basic.c",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Basic/Basic.c",
+  "output": "cunit/CMakeFiles/cunit.dir/Sources/Basic/Basic.c.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux/cunit",
+  "command": "/usr/lib64/ccache/cc  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit  -Wall -Werror -Werror=strict-prototypes -o CMakeFiles/cunit.dir/Sources/Automated/Automated.c.o -c /home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Automated/Automated.c",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Automated/Automated.c",
+  "output": "cunit/CMakeFiles/cunit.dir/Sources/Automated/Automated.c.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux/cunit",
+  "command": "/usr/lib64/ccache/cc  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit  -Wall -Werror -Werror=strict-prototypes -o CMakeFiles/cunit.dir/Sources/CI/CUnitCI.c.o -c /home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/CI/CUnitCI.c",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/CI/CUnitCI.c",
+  "output": "cunit/CMakeFiles/cunit.dir/Sources/CI/CUnitCI.c.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux/cunit",
+  "command": "/usr/lib64/ccache/cc  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit  -Wall -Werror -Werror=strict-prototypes -o CMakeFiles/cunit.dir/Sources/Framework/CUError.c.o -c /home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Framework/CUError.c",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Framework/CUError.c",
+  "output": "cunit/CMakeFiles/cunit.dir/Sources/Framework/CUError.c.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux/cunit",
+  "command": "/usr/lib64/ccache/cc  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit  -Wall -Werror -Werror=strict-prototypes -o CMakeFiles/cunit.dir/Sources/Framework/MessageHandlers.c.o -c /home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Framework/MessageHandlers.c",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Framework/MessageHandlers.c",
+  "output": "cunit/CMakeFiles/cunit.dir/Sources/Framework/MessageHandlers.c.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux/cunit",
+  "command": "/usr/lib64/ccache/cc  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit  -Wall -Werror -Werror=strict-prototypes -o CMakeFiles/cunit.dir/Sources/Framework/MyMem.c.o -c /home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Framework/MyMem.c",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Framework/MyMem.c",
+  "output": "cunit/CMakeFiles/cunit.dir/Sources/Framework/MyMem.c.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux/cunit",
+  "command": "/usr/lib64/ccache/cc  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit  -Wall -Werror -Werror=strict-prototypes -o CMakeFiles/cunit.dir/Sources/Framework/TestDB.c.o -c /home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Framework/TestDB.c",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Framework/TestDB.c",
+  "output": "cunit/CMakeFiles/cunit.dir/Sources/Framework/TestDB.c.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux/cunit",
+  "command": "/usr/lib64/ccache/cc  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit  -Wall -Werror -Werror=strict-prototypes -o CMakeFiles/cunit.dir/Sources/Framework/TestRun.c.o -c /home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Framework/TestRun.c",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Framework/TestRun.c",
+  "output": "cunit/CMakeFiles/cunit.dir/Sources/Framework/TestRun.c.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux/cunit",
+  "command": "/usr/lib64/ccache/cc  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit  -Wall -Werror -Werror=strict-prototypes -o CMakeFiles/cunit.dir/Sources/Framework/Util.c.o -c /home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Framework/Util.c",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Framework/Util.c",
+  "output": "cunit/CMakeFiles/cunit.dir/Sources/Framework/Util.c.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux/cunit",
+  "command": "/usr/lib64/ccache/cc  -I/home/pitau/data-local/code/osfes/myProject_linux/cunit  -Wall -Werror -Werror=strict-prototypes -o CMakeFiles/cunit.dir/Sources/Console/Console.c.o -c /home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Console/Console.c",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/cunit/Sources/Console/Console.c",
+  "output": "cunit/CMakeFiles/cunit.dir/Sources/Console/Console.c.o"
+},
+{
+  "directory": "/home/pitau/data-local/code/osfes/myProject_linux/osapi",
+  "command": "/usr/lib64/ccache/c++  -I/home/pitau/data-local/code/osfes/myProject_linux/osapi -I/home/pitau/data-local/code/osfes/myProject_linux/osapi/linux  -o CMakeFiles/osapi.dir/linux/osapi_linux.cpp.o -c /home/pitau/data-local/code/osfes/myProject_linux/osapi/linux/osapi_linux.cpp",
+  "file": "/home/pitau/data-local/code/osfes/myProject_linux/osapi/linux/osapi_linux.cpp",
+  "output": "osapi/CMakeFiles/osapi.dir/linux/osapi_linux.cpp.o"
+}
+]

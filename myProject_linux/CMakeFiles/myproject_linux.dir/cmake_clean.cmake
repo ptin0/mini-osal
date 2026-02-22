@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/myproject_linux.dir/osapi_test/main.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/main.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_00_thread_name.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_00_thread_name.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_01_thread_creation.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_01_thread_creation.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_02_thread_join.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_02_thread_join.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_03_thread_suspend_resume.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_03_thread_suspend_resume.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_04_thread_delay.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_04_thread_delay.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_05_thread_priority.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_05_thread_priority.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_06_thread_priority_change.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_06_thread_priority_change.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_07_thread_run_detailed.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_07_thread_run_detailed.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_08_thread_state.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_08_thread_state.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_09_thread_suspend_inactive.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_09_thread_suspend_inactive.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_10_thread_stack_size.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_10_thread_stack_size.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_20_mutex.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_20_mutex.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_21_recursive_mutex.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_21_recursive_mutex.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_22_mutex_detailed.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_22_mutex_detailed.cpp.o.d"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_30_mortal_thread.cpp.o"
+  "CMakeFiles/myproject_linux.dir/osapi_test/test_30_mortal_thread.cpp.o.d"
+  "myproject_linux"
+  "myproject_linux.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/myproject_linux.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
