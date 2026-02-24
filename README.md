@@ -4,7 +4,7 @@ Unifies basic threading, mutex and memory management APIs so a single codebase c
 
 # Background
 This is a university project, that aimed at teaching basics of RTOS concepts: threads, mutexes, memory management.
-We got the skeleton code and devop, our task was to implement OSAL that passed the tests for FreeRTOS, RTX and Linux or Windows.
+We got the skeleton code with API and devop, our task was to implement OSAL that passed the tests for FreeRTOS, RTX and Linux or Windows.
 Our task was to write implementations that pass provided unit tests.
 
 # Limitations
@@ -18,6 +18,8 @@ The project works, but more as didactic task, than anything usable.
 - Heap management (allocation, deallocation and heap usage)
 
 # Project structure
-- `myProject` FreeRTOS implementations
-- `myProject_rtx` RTX implementations
-- `myProject_linux` Linux implementations
+- `myProject` FreeRTOS implementations - most complete, native FreeRTOS API maps well to the abstraction
+- `myProject_rtx` RTX implementations - functional, CMSIS-OS2 API slightly less aligned with the interface
+- `myProject_linux` Linux implementations - works, but POSIX threading model does not map cleanly to RTOS abstractions
+
+My code resides in `myProject[_platform]/osapi/<platform>/`.
